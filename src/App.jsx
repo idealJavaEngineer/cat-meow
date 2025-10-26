@@ -1,4 +1,5 @@
 import { useEffect, useState, useRef } from "react";
+import "./App.css";
 
 const meows = [
   "/sounds/meow1.mp3",
@@ -33,6 +34,7 @@ function CatCard({ cat }) {
 
   return (
     <div
+      id="cat-content-container"
       className="bg-white shadow-lg rounded-2xl p-4 flex flex-col items-center text-center"
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
@@ -175,6 +177,7 @@ export default function App() {
         height: "100vh",
       }}>
       <div
+        id="header"
         style={{
           background: "rgb(255, 217, 217)",
           width: "100%",
